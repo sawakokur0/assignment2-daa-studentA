@@ -1,0 +1,5 @@
+ArrayType,AvgTimeMs,MaxTimeMs,MinTimeMs,AvgOperations
+random,0,000,0,000,0,000,0
+sorted,0,000,0,000,0,000,0
+nearly_sorted,0,000,0,000,0,000,0
+reverse,0,000,0,000,0,000,0
